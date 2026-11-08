@@ -205,7 +205,7 @@ public class ErosionClient
         return;
     }
 
-    @SubscribeEvent 
+    @SubscribeEvent
     public static final void onTooltip(ItemTooltipEvent e)
     {
         var currentItem = e.getItemStack().getItem();

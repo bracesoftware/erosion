@@ -289,7 +289,7 @@ public class ErosionRegistry
         );
     }
 
-    public static class GasTypes
+    public static final class GasTypes
     {
         public static final GasType SULFUR_DIOXIDE = new GasType(
             RawRegistry.SULFUR_DIOXIDE.getId(),
