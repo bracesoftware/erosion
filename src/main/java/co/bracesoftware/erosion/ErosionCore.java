@@ -2688,6 +2688,10 @@ public class ErosionCore
                 Component.literal("Used to seal the crucible so you can make alloys.")
                 .withStyle(ChatFormatting.DARK_AQUA, ChatFormatting.BOLD)
             );
+            desc.add(
+                Component.literal("- Prevents oxidation!")
+                .withStyle(ChatFormatting.DARK_PURPLE, ChatFormatting.ITALIC)
+            );
         }
 
         if(currentItem instanceof ErosionSimpleItems.GasMask git)
